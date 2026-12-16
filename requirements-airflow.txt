@@ -1,0 +1,4 @@
+# Ставятся в образ Airflow поверх constraints Apache Airflow 2.10.5 / Python 3.12.
+pandas
+boto3
+python-dotenv

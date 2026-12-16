@@ -1,0 +1,19 @@
+[2026-12-16T20:58:06.971+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-16T20:58:07.001+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: shop_etl.extract batch2_first [queued]>
+[2026-12-16T20:58:07.012+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: shop_etl.extract batch2_first [queued]>
+[2026-12-16T20:58:07.012+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-12-16T20:58:07.029+0000] {taskinstance.py:2890} INFO - Executing <Task(_PythonDecoratedOperator): extract> on 2026-12-16 20:58:05+00:00
+[2026-12-16T20:58:07.041+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'shop_etl', 'extract', 'batch2_first', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/shop_etl.py', '--cfg-path', '/tmp/tmpjcxthbuh']
+[2026-12-16T20:58:07.043+0000] {standard_task_runner.py:105} INFO - Job 5: Subtask extract
+[2026-12-16T20:58:07.045+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=798) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-12-16T20:58:07.046+0000] {standard_task_runner.py:72} INFO - Started process 800 to run task
+[2026-12-16T20:58:07.122+0000] {task_command.py:467} INFO - Running <TaskInstance: shop_etl.extract batch2_first [running]> on host 4888da0bdf62
+[2026-12-16T20:58:07.264+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='shop_etl' AIRFLOW_CTX_TASK_ID='extract' AIRFLOW_CTX_EXECUTION_DATE='2026-12-16T20:58:05+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='batch2_first'
+[2026-12-16T20:58:07.265+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-16T20:58:07.465+0000] {logging_mixin.py:190} INFO - extract raw/batches/batch_2026-01-02.csv: строк 4, в stg до замены было 0
+[2026-12-16T20:58:07.465+0000] {python.py:240} INFO - Done. Returned value was: batch_2026-01-02
+[2026-12-16T20:58:07.511+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-16T20:58:07.511+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=shop_etl, task_id=extract, run_id=batch2_first, execution_date=20261216T205805, start_date=20261216T205807, end_date=20261216T205807
+[2026-12-16T20:58:07.582+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-16T20:58:07.634+0000] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-16T20:58:07.636+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

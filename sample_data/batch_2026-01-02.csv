@@ -1,0 +1,5 @@
+store_name,address,product_name,price,quantity,amount,purchased_at
+Store B,Side St 2,Milk,1.50,3,4.50,2026-01-02 09:00:00
+Store A,Main St 1,Milk,1.50,1,1.50,2026-01-02 12:00:00
+Store A,Main St 1,Bread,2.00,2,4.00,2026-01-01 18:00:00
+Store B,Side St 2,Bread,-1,0,0,not-a-date

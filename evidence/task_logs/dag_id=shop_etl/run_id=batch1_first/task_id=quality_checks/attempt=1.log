@@ -1,0 +1,19 @@
+[2026-12-16T20:54:55.969+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-16T20:54:56.005+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: shop_etl.quality_checks batch1_first [queued]>
+[2026-12-16T20:54:56.018+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: shop_etl.quality_checks batch1_first [queued]>
+[2026-12-16T20:54:56.018+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-12-16T20:54:56.042+0000] {taskinstance.py:2890} INFO - Executing <Task(_PythonDecoratedOperator): quality_checks> on 2026-12-16 20:54:50+00:00
+[2026-12-16T20:54:56.056+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=467) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-12-16T20:54:56.053+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'shop_etl', 'quality_checks', 'batch1_first', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/shop_etl.py', '--cfg-path', '/tmp/tmpx38pdsyp']
+[2026-12-16T20:54:56.057+0000] {standard_task_runner.py:72} INFO - Started process 470 to run task
+[2026-12-16T20:54:56.057+0000] {standard_task_runner.py:105} INFO - Job 4: Subtask quality_checks
+[2026-12-16T20:54:56.140+0000] {task_command.py:467} INFO - Running <TaskInstance: shop_etl.quality_checks batch1_first [running]> on host 4888da0bdf62
+[2026-12-16T20:54:56.301+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='shop_etl' AIRFLOW_CTX_TASK_ID='quality_checks' AIRFLOW_CTX_EXECUTION_DATE='2026-12-16T20:54:50+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='batch1_first'
+[2026-12-16T20:54:56.302+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-16T20:54:56.319+0000] {logging_mixin.py:190} INFO - quality batch_2026-01-01: ods.purchase строк 2, дублей 0, NULL 0
+[2026-12-16T20:54:56.320+0000] {python.py:240} INFO - Done. Returned value was: batch_2026-01-01
+[2026-12-16T20:54:56.367+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-16T20:54:56.368+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=shop_etl, task_id=quality_checks, run_id=batch1_first, execution_date=20261216T205450, start_date=20261216T205456, end_date=20261216T205456
+[2026-12-16T20:54:56.433+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-16T20:54:56.466+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-16T20:54:56.468+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

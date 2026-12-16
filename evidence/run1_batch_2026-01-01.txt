@@ -1,0 +1,25 @@
+Pager usage is off.
+     relation     | rows 
+------------------+------
+ ods.product      |    2
+ ods.purchase     |    2
+ ods.store        |    1
+ stg.batch        |    1
+ stg.purchase_raw |    2
+ stg.reject       |    0
+(6 rows)
+
+     batch_id     |            source_key            | row_count | rejected_count 
+------------------+----------------------------------+-----------+----------------
+ batch_2026-01-01 | raw/batches/batch_2026-01-01.csv |         2 |              0
+(1 row)
+
+ purchases | unique_keys 
+-----------+-------------
+         2 |           2
+(1 row)
+
+ product_id | purchased_at | copies 
+------------+--------------+--------
+(0 rows)
+

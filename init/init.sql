@@ -1,0 +1,3 @@
+-- Схема ДЗ1 больше не применяется.
+-- Слои ДЗ2 создаёт sql/01_layers.sql, база Airflow — sql/00_airflow_db.sql.
+-- docker-compose монтирует каталог sql/, а не этот файл.
